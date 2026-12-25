@@ -1,0 +1,37 @@
+{
+  "name": "pdf-bates-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit court PDF exhibit binders from raw bytes: verify gap-free/duplicate-free Bates continuity, count clickable TOC /Link annotations and /Outlines bookmarks, detect leaked /Info & XMP metadata, and print SHA-256 chain-of-custody digests.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "bates-numbering",
+    "bates-stamping",
+    "legaltech",
+    "ediscovery",
+    "litigation",
+    "court-exhibits",
+    "metadata",
+    "cli",
+    "nodejs"
+  ],
+  "bin": {
+    "pdf-bates-audit": "./bin/pdf-bates-audit.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node bin/pdf-bates-audit.mjs --demo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CHInatsuShita/pdf-bates-audit.git"
+  },
+  "homepage": "https://exhibitpack-6un.pages.dev"
+}
